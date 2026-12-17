@@ -1,9 +1,9 @@
-#!name=Spotify去广告
-#!desc=移除播放广告，恢复歌手和专辑列表的正常展示。修改插件自定义配置项需要重新登陆方可生效。
-#!openUrl=https://apps.apple.com/app/id324684580
-#!author=talltze[https://github.com/talltze]
-#!system=iOS, iPadOS
-#!icon=https://github.com/talltze/module/blob/main/spotify.svg
+#!name = Spotify Premium解锁
+#!desc = 解锁Premium，加入歌词翻译，支持自定义翻译代理。
+#!openUrl = https://apps.apple.com/app/id324684580
+#!author = talltze[https://github.com/talltze]
+#!icon = https://raw.githubusercontent.com/talltze/module/main/spotify.svg
+#!system = iOS, iPadOS
 
 [Argument]
 lyricTranslate = switch,true,type=boolean,tag=歌词翻译,desc=双语原文在上译文在下，统一全部翻译成中文；关掉则不翻译
