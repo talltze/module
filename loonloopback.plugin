@@ -3,7 +3,7 @@
 #!openUrl=https://nsloon.app/docs/General/
 #!author=talltze[https://github.com/talltze]
 #!icon=https://raw.githubusercontent.com/talltze/module/main/loonloopback.jpg
-#!system=iOS,iPadOS
+#!system=iOS, iPadOS
 
 [General]
 include-tun = 10.7.0.1/32
