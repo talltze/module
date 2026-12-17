@@ -5,8 +5,6 @@
 #!author=talltze[https://github.com/talltze]
 #!system=iOS, iPadOS
 
-
-
 [Argument]
 lyricTranslate = switch,true,type=boolean,tag=歌词翻译,desc=双语原文在上译文在下，统一全部翻译成中文；关掉则不翻译
 vendor = select,"谷歌翻译","微软翻译","百度翻译",type=string,tag=翻译来源,desc=谷歌免费免密钥；微软/百度需在下方填密钥，缺了弹通知提醒并自动回退谷歌翻译
