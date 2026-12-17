@@ -3,8 +3,8 @@
 #!desc=解锁多邻国Super会员，解锁角色通话功能。
 #!openUrl=https://apps.apple.com/app/id570060128
 #!author=talltze[https://github.com/talltze]
-#!system=iOS, iPadOS
 #!icon=https://raw.githubusercontent.com/talltze/module/main/duolingo.png
+#!system=iOS,iPadOS
 
 [MITM]
 hostname = ios-api-*.duolingo.com, ios-api-*.duolingo.cn, api*.duolingo.com, api*.duolingo.cn
