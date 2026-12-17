@@ -4,7 +4,7 @@
 #!openUrl=https://apps.apple.com/app/id570060128
 #!author=talltze[https://github.com/talltze]
 #!system=iOS, iPadOS
-#!icon=https://raw.githubusercontent.com/talltze/module/main/duolingo.PNG
+#!icon=https://raw.githubusercontent.com/talltze/module/main/duolingo.png
 
 [MITM]
 hostname = ios-api-*.duolingo.com, ios-api-*.duolingo.cn, api*.duolingo.com, api*.duolingo.cn
