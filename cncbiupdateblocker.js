@@ -5,7 +5,7 @@ const opKey = Object.keys(headers).find(
 const op = opKey ? String(headers[opKey]) : "";
 
 if (op.includes("updateVersion")) {
-  console.log(`[CNCB] 拦截更新检查: ${op}`);
+  console.log(`[CNCBI] 拦截更新检查: ${op}`);
   $done({
     response: {
       status: 404,
