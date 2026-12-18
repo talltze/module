@@ -6,7 +6,7 @@
 #!system=iOS, iPadOS
 
 [Script]
-http-request ^https://mgs\.cncbinternational\.com:8001/mgw\.htm(?:\?|$) script-path=https://raw.githubusercontent.com/talltze/module/main/cncbiupdateblocker.js, requires-body=false, timeout=10, tag=CNCBUpdateBlocker
+http-request ^https://mgs\.cncbinternational\.com:8001/mgw\.htm(?:\?|$) script-path=https://raw.githubusercontent.com/talltze/module/main/cncbiupdateblocker.js, requires-body=false, timeout=10, tag=CNCBIUpdateBlocker
 
 [MITM]
 hostname = maas.cncbinternational.com, mgs.cncbinternational.com
