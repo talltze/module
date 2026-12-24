@@ -1,9 +1,11 @@
-#!name=Loon🎈本地回环
-#!desc=替代LocalDevVPN，为AltStore提供本地回环。
-#!openUrl=https://nsloon.app/docs/General/
-#!author=talltze[https://github.com/talltze]
-#!icon=https://raw.githubusercontent.com/talltze/module/main/icons/loonloopback.jpg
-#!system=iOS, iPadOS
+#!name = Loon🎈本地回环
+#!desc = 替代 LocalDevVPN，为 AltStore 提供本地回环。
+#!openUrl = https://nsloon.app/docs/General/
+#!author = talltze[https://github.com/talltze]
+#!icon = https://raw.githubusercontent.com/talltze/module/main/icons/loonloopback.jpg
+#!system = iOS, iPadOS
+#!date = 2026-12-24
+#!tag = 工具
 
 [General]
 include-tun = 10.7.0.1/32
