@@ -2,7 +2,7 @@
 #!desc = 会员配置，首页与播放页去广告，集成歌词补全和双语翻译。
 #!openUrl = https://apps.apple.com/app/id324684580
 #!author = Reukix[https://github.com/Reukix]
-#!icon = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/spotify(1).png
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Spotify.png
 #!system = iOS, iPadOS
 #!date = 2026-12-24
 #!tag = 增强
