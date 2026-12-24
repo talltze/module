@@ -1,0 +1,30 @@
+# Module
+
+自用轻量级 **Loon** 插件与脚本集合，面向 iOS / iPadOS。  
+Lightweight **Loon** plugins and scripts for iOS / iPadOS.
+
+---
+
+## Plugins / 插件列表
+
+| Plugin | Description | Raw | Install |
+| :--- | :--- | :--- | :--- |
+| **Loon🎈本地回环** | 替代 LocalDevVPN，为 AltStore 等侧载工具提供本地回环。<br>Local loopback support for AltStore without LocalDevVPN. | [loonloopback.plugin](https://raw.githubusercontent.com/talltze/module/main/loonloopback.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Floonloopback.plugin) |
+| **CNCBI🚫UpdateBlocker** | 屏蔽旧版信银国际（inMotion）App 的强制更新弹窗。<br>Block forced update prompts on older CNCBI inMotion versions. | [cncbiupdateblocker.plugin](https://raw.githubusercontent.com/talltze/module/main/cncbiupdateblocker.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Fcncbiupdateblocker.plugin) |
+| **Duo🔓Unlocker** | 解锁多邻国 Super 会员与角色通话功能。<br>Unlock Duolingo Super features and roleplay calls. | [duounlocker.plugin](https://raw.githubusercontent.com/talltze/module/main/duounlocker.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Fduounlocker.plugin) |
+| **Spotify🔓Unlocker** | 解锁 Premium 功能，支持歌词翻译与自定义翻译代理。<br>Unlock Spotify Premium features with lyrics translation support. | [spotifyunlocker.plugin](https://raw.githubusercontent.com/talltze/module/main/spotifyunlocker.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Fspotifyunlocker.plugin) |
+
+---
+
+## Usage / 安装方式
+
+1. 在 iOS / iPadOS 上点击上方 **Import to Loon** 即可一键导入；
+2. 或复制对应 .plugin 的 Raw 链接，在 Loon 的 **配置 → 插件 → +** 中手动添加；
+3. 涉及 MitM 的插件请确保已在 Loon 中信任并启用 MitM 证书。
+
+---
+
+## Disclaimer / 免责声明
+
+- 本仓库所有插件与脚本仅供个人学习与技术研究，请勿用于任何商业用途。
+- 请遵守所在地区法律法规及各应用服务条款，使用本仓库内容产生的任何后果由使用者自行承担。
