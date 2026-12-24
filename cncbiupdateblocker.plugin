@@ -2,7 +2,7 @@
 #!desc = 屏蔽旧版信银国际 App 的强制更新弹窗
 #!openUrl = https://apps.apple.com/app/id1294956074
 #!author = talltze[https://github.com/talltze]
-#!icon = https://raw.githubusercontent.com/talltze/module/main/icons/cncbi.heic
+#!icon = https://raw.githubusercontent.com/talltze/module/main/icons/cncbi.jpg
 #!system = iOS, iPadOS
 #!date = 2026-12-24
 #!tag = 增强
