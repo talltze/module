@@ -12,7 +12,6 @@ Lightweight **Loon** plugins and scripts for iOS / iPadOS.
 | **Loon🎈本地回环** | 替代 LocalDevVPN，为 AltStore 等侧载工具提供本地回环。<br>Local loopback support for AltStore without LocalDevVPN. | [loonloopback.plugin](https://raw.githubusercontent.com/talltze/module/main/loonloopback.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Floonloopback.plugin) |
 | **CNCBI🚫UpdateBlocker** | 屏蔽旧版信银国际（inMotion）App 的强制更新弹窗。<br>Block forced update prompts on older CNCBI inMotion versions. | [cncbiupdateblocker.plugin](https://raw.githubusercontent.com/talltze/module/main/cncbiupdateblocker.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Fcncbiupdateblocker.plugin) |
 | **Duo🔓Unlocker** | 解锁多邻国 Super 会员与角色通话功能。<br>Unlock Duolingo Super features and roleplay calls. | [duounlocker.plugin](https://raw.githubusercontent.com/talltze/module/main/duounlocker.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Fduounlocker.plugin) |
-| **Spotify🔓Unlocker** | 解锁 Premium 功能，支持歌词翻译与自定义翻译代理。<br>Unlock Spotify Premium features with lyrics translation support. | [spotifyunlocker.plugin](https://raw.githubusercontent.com/talltze/module/main/spotifyunlocker.plugin) | [Import to Loon](loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ftalltze%2Fmodule%2Fmain%2Fspotifyunlocker.plugin) |
 
 ---
 
