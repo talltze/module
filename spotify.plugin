@@ -1,5 +1,5 @@
 #!name = Spotify Premium
-#!desc = 会员配置、首页与播放页去广告，集成歌词补全和双语翻译。更新后请停用其他 Spotify 歌词插件，避免重复处理同一接口。
+#!desc = 会员配置，首页与播放页去广告，集成歌词补全和双语翻译。
 #!openUrl = https://apps.apple.com/app/id324684580
 #!author = Reukix[https://github.com/Reukix]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/spotify.png
