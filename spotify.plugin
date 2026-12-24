@@ -1,0 +1,30 @@
+#!name = Spotify Premium
+#!desc = 会员配置、首页与播放页去广告，集成歌词补全和双语翻译。更新后请停用其他 Spotify 歌词插件，避免重复处理同一接口。
+#!tag = 去广告
+#!date = 2026-12-02
+#!version = 2026.12.02.1
+#!switch = Lyrics, true, tag = 歌词补全, desc = 启用歌词补全（已有官方歌词优先保留；外部歌词按歌名、歌手和时长匹配）
+#!switch = Translate, true, tag = 歌词翻译, desc = 启用歌词双语翻译
+#!input = TargetLanguage, zh-CN, tag = 目标语言, desc = 翻译目标语言，默认 zh-CN
+
+[Rule]
+DOMAIN, aet.spotify.com, REJECT
+
+[Rewrite]
+^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/(?:user-customization-service\/v1\/customize|nebula\/v1\/configuration\/attributes|remote-config-resolver\/v3\/configuration)\/?(?:\?[^#]*)?$ header-del if-none-match
+^https:\/\/(spclient\.wg|.*-spclient)\.spotify\.com(:443)?\/pendragon reject
+^https:\/\/.*-spclient\.spotify\.com(:443)?\/pam-view-service\/ reject
+^https:\/\/.*37i9dQZF1EYkqdzj48dyYq reject
+^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service reject-200
+
+[Script]
+http-response ^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/casita\/v1\/home\/default\/?(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-home.js?v=0e4692c6dc47, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=5, tag=spotify-home
+http-response ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-search.js?v=511d67b05081, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=5, tag=spotify-search
+http-response ^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/scrollsita\/v[0-9]+\/scroll\/spotify:[^?#]+(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-lyrics.js?v=caf13ded9c7b, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=8, argument="Lyrics={Lyrics}&Translate={Translate}&TargetLanguage={TargetLanguage}", tag=spotify-scroll
+http-response ^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/color-lyrics\/v2\/track\/[A-Za-z0-9]{22}(?:\/image\/[^/?#]+)?\/?(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-lyrics.js?v=caf13ded9c7b, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=20, argument="Lyrics={Lyrics}&Translate={Translate}&TargetLanguage={TargetLanguage}", tag=spotify-lyrics
+http-response ^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/(?:extended-metadata\/v0\/extended-metadata|metadata\/4\/track\/[a-fA-F0-9]{32})(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-lyrics.js?v=caf13ded9c7b, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=5, argument="Lyrics={Lyrics}&Translate={Translate}&TargetLanguage={TargetLanguage}", tag=spotify-lyrics-metadata
+http-response ^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/connect-state\/v1\/devices\/[^/?#]+\/?(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-lyrics.js?v=caf13ded9c7b, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=5, argument="Lyrics={Lyrics}&Translate={Translate}&TargetLanguage={TargetLanguage}", tag=spotify-lyrics-playback
+http-response ^https:\/\/(?:[A-Za-z0-9-]+-)?spclient(?:\.wg)?\.spotify\.com(?::443)?\/(?:bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize|nebula\/v1\/configuration\/attributes|remote-config-resolver\/v3\/configuration)\/?(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/Reukix/ukix/refs/heads/main/js/Spotify-proto.js?v=c43b7098ce22, requires-body=true, binary-body-mode=true, max-size=2097152, timeout=5, tag=spotify-proto
+
+[MITM]
+hostname = spclient.wg.spotify.com, *spclient.spotify.com, *-spclient.wg.spotify.com
