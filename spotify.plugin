@@ -1,8 +1,9 @@
 #!name = Spotify Premium
 #!desc = 会员配置、首页与播放页去广告，集成歌词补全和双语翻译。更新后请停用其他 Spotify 歌词插件，避免重复处理同一接口。
-#!tag = 去广告
-#!date = 2026-12-02
-#!version = 2026.12.02.1
+#!openUrl = https://apps.apple.com/app/id324684580
+#!author = Reukix[https://github.com/Reukix]
+#!icon = https://raw.githubusercontent.com/talltze/module/main/icons/spotify.png
+#!system = iOS, iPadOS
 #!switch = Lyrics, true, tag = 歌词补全, desc = 启用歌词补全（已有官方歌词优先保留；外部歌词按歌名、歌手和时长匹配）
 #!switch = Translate, true, tag = 歌词翻译, desc = 启用歌词双语翻译
 #!input = TargetLanguage, zh-CN, tag = 目标语言, desc = 翻译目标语言，默认 zh-CN
