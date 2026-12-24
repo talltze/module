@@ -1,9 +1,11 @@
-#!name=拼多多🚫去广告
-#!desc=屏蔽拼多多开屏广告、/d5 HTTPDNS 绕过、QUIC 及埋点遥测，轻量不误伤正常购物与支付。
-#!openUrl=https://apps.apple.com/app/id1044283059
-#!author=talltze[https://github.com/talltze]
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/PinDuoDuo.png
-#!system=iOS, iPadOS
+#!name = 拼多多🚫去广告
+#!desc = 屏蔽拼多多开屏广告、/d5 HTTPDNS 绕过、QUIC 及埋点遥测，轻量不误伤正常购物与支付。
+#!openUrl = https://apps.apple.com/app/id1044283059
+#!author = talltze[https://github.com/talltze]
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/PinDuoDuo.png
+#!system = iOS, iPadOS
+#!date = 2026-12-24
+#!tag = 去广告
 
 [Rule]
 # 屏蔽拼多多 QUIC，避免绕过重写规则
@@ -22,9 +24,9 @@ DOMAIN,th.pinduoduo.com,REJECT
 
 [Rewrite]
 # 开屏广告
-^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/cappuccino\/splash(?:\?|$) reject-dict
+request if ${url} ~= /^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/cappuccino\/splash(?:\?|$)/ then reject_dict(200)
 # 探测与日志上报
-^https?:\/\/xg\.pinduoduo\.com\/ngrtt\/zqog(?:\?|$) reject-200
+request if ${url} ~= /^https?:\/\/xg\.pinduoduo\.com\/ngrtt\/zqog(?:\?|$)/ then reject(200)
 
-[MITM]
+[Mitm]
 hostname = api.pinduoduo.com, api.yangkeduo.com
