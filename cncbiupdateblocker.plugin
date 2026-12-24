@@ -2,11 +2,11 @@
 #!desc= 屏蔽旧版信银国际App的强制更新弹窗
 #!openUrl=https://apps.apple.com/app/id1294956074
 #!author=talltze[https://github.com/talltze]
-#!icon=https://raw.githubusercontent.com/talltze/module/main/cncbi.heic
+#!icon=https://raw.githubusercontent.com/talltze/module/main/icons/cncbi.heic
 #!system=iOS, iPadOS
 
 [Script]
-http-request ^https://mgs\.cncbinternational\.com:8001/mgw\.htm(?:\?|$) script-path=https://raw.githubusercontent.com/talltze/module/main/cncbiupdateblocker.js, requires-body=false, timeout=10, tag=CNCBIUpdateBlocker
+http-request ^https://mgs\.cncbinternational\.com:8001/mgw\.htm(?:\?|$) script-path=https://raw.githubusercontent.com/talltze/module/main/scripts/cncbiupdateblocker.js, requires-body=false, timeout=10, tag=CNCBIUpdateBlocker
 
 [MITM]
 hostname = maas.cncbinternational.com, mgs.cncbinternational.com
