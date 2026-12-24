@@ -2,7 +2,7 @@
 #!desc=屏蔽拼多多开屏广告、/d5 HTTPDNS 绕过、QUIC 及埋点遥测，轻量不误伤正常购物与支付。
 #!openUrl=https://apps.apple.com/app/id1044283059
 #!author=talltze[https://github.com/talltze]
-#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Advertising.png
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/PinDuoDuo.png
 #!system=iOS, iPadOS
 
 [Rule]
