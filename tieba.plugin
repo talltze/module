@@ -1,0 +1,35 @@
+#!name = 百度贴吧去广告
+#!desc = 屏蔽百度贴吧开屏广告、QUIC、日志上报，并移除「我的」页面中的度小满钱包、游戏专区与推广横幅。
+#!openUrl = https://apps.apple.com/app/id477927812
+#!author = talltze[https://github.com/talltze]
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Tieba.png
+#!system = iOS, iPadOS
+#!date = 2026-12-24
+#!tag = 去广告
+
+[Rule]
+# 屏蔽贴吧 QUIC，避免绕过重写与脚本
+AND,((DOMAIN-SUFFIX,tieba.baidu.com),(PROTOCOL,QUIC)),REJECT
+AND,((DOMAIN,tiebac.baidu.com),(PROTOCOL,QUIC)),REJECT
+AND,((DOMAIN,qtieba.baidu.com),(PROTOCOL,QUIC)),REJECT
+
+# 屏蔽百度广告 SDK 与配置域名
+DOMAIN,afd.baidu.com,REJECT
+DOMAIN,afdconf.baidu.com,REJECT
+DOMAIN,mobads.baidu.com,REJECT
+DOMAIN,mobads-logs.baidu.com,REJECT
+DOMAIN,mobads-pre-config.cdn.bcebos.com,REJECT
+DOMAIN,cpro.baidustatic.com,REJECT
+
+[Rewrite]
+# 贴吧开屏广告
+request if ${url} ~= /^https?:\/\/(c\.tieba|tiebac)\.baidu\.com\/c\/s\/splash(?:Schedule)?(?:\?|$)/ then reject_dict(200)
+# 贴吧广告日志与埋点上报
+request if ${url} ~= /^https?:\/\/(c\.tieba|tiebac)\.baidu\.com\/c\/s\/(adLog|newlog|pv)(?:\?|$)/ then reject(200)
+
+[Script]
+# 净化「我的」页面（移除度小满钱包、游戏专区、SVIP 推广横幅）与同步配置
+response if ${url} ~= /^https?:\/\/(c\.tieba|tiebac)\.baidu\.com\/c\/(u\/user\/profile|s\/sync)(?:\?|$)/ then script("https://raw.githubusercontent.com/talltze/module/main/scripts/tieba.js") with requires_body=true, timeout=10, tag="贴吧页面净化"
+
+[Mitm]
+hostname = c.tieba.baidu.com, tiebac.baidu.com
