@@ -1,11 +1,17 @@
 #!name = Duo🔓Unlocker
-#!desc = 解锁多邻国 Super 会员，解锁角色通话功能。
+#!desc = 解锁多邻国 Super 会员、角色通话功能，并拦截漏网第三方广告域名。
 #!openUrl = https://apps.apple.com/app/id570060128
 #!author = talltze[https://github.com/talltze]
-#!icon = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/duolingo(1).png
+#!icon = https://raw.githubusercontent.com/talltze/module/main/icons/duolingo.png
 #!system = iOS, iPadOS
-#!date = 2026-12-24
+#!date = 2026-12-25
 #!tag = 增强
+
+[Rule]
+# 屏蔽多邻国调用的第三方广告 SDK 域名
+DOMAIN-SUFFIX,app-ads-services.com,REJECT
+DOMAIN-SUFFIX,rubiconproject.com,REJECT
+DOMAIN,cdn.confiant-integrations.net,REJECT
 
 [Script]
 response if ${url} ~= /^https?:\/\/(ios-api-[a-z0-9-]+|api\d+)\.duolingo\.c(n|om)\/2023-05-23\/(batch|users\/[^\/?#]+)(?:[?#]|$)/i then script("https://raw.githubusercontent.com/talltze/module/main/scripts/duounlocker.js") with tag="DuoUnlocker", requires_body=true, timeout=120
