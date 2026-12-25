@@ -1,5 +1,5 @@
 #!name = 拼多多去广告
-#!desc = 屏蔽拼多多开屏广告、/d5 HTTPDNS 绕过、QUIC、埋点遥测与 STUN 探测，轻量不误伤正常购物与支付。
+#!desc = 屏蔽拼多多开屏广告、HTTPDNS 绕过、QUIC、埋点遥测与 STUN 探测。
 #!openUrl = https://apps.apple.com/app/id1044283059
 #!author = talltze[https://github.com/talltze]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/pinduoduo.jpg
