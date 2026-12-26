@@ -1,14 +1,15 @@
 #!name = CNCBI🚫NoUpdate
 #!desc = 屏蔽旧版信银国际 App 的强制更新弹窗
-#!openUrl = https://apps.apple.com/app/id1294956074
+#!homepage = https://apps.apple.com/app/id1294956074
 #!author = talltze[https://github.com/talltze]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/cncbi.jpg
 #!system = iOS, iPadOS
-#!date = 2026-12-26
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-27
 #!tag = 增强
 
-[Script]
-request if ${url} ~= /^https:\/\/mgs\.cncbinternational\.com:8001\/mgw\.htm(?:\?|$)/ then script("https://raw.githubusercontent.com/talltze/module/main/scripts/cncbinoupdate.js") with requires_body=false, timeout=10, tag="CNCBINoUpdate"
+[Rewrite]
+request if ${url} ~= /^https:\/\/mgs\.cncbinternational\.com:8001\/mgw\.htm(?:\?|$)/ && ${request.header['operation-type']} ~= /updateVersion/ then reject_dict(404)
 
 [Mitm]
 hostname = mgs.cncbinternational.com
