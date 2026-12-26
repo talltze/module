@@ -1,6 +1,6 @@
 #!name = Loon🎈本地回环
 #!desc = 替代 LocalDevVPN，为 AltStore 提供本地回环。
-#!homepage = https://nsloon.app/docs/General/
+#!openUrl = https://nsloon.app/docs/General/
 #!author = talltze[https://github.com/talltze]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/loonloopback.jpg
 #!system = iOS, iPadOS

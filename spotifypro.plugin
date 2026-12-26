@@ -1,6 +1,6 @@
 #!name = Spotify🎧Pro
 #!desc = 会员配置，首页与播放页去广告，集成歌词补全和双语翻译。
-#!homepage = https://apps.apple.com/app/id324684580
+#!openUrl = https://apps.apple.com/app/id324684580
 #!author = Reukix[https://github.com/Reukix]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/spotify.jpg
 #!system = iOS, iPadOS

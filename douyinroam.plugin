@@ -1,6 +1,6 @@
 #!name = 抖音🧭漫游
 #!desc = 将抖音评论、社交与核心接口分流至自定义策略组，同时保留视频、信息流、以及字节系其它应用的直连，不消耗代理流量。请在插件设置中点击「策略」选择目标节点或自定义策略组，并在 Loon 中开启「SNI 辅助规则匹配」防止纯 IP 绕过；如同时启用广告拦截类插件，建议将本插件置于其上方。
-#!homepage = https://apps.apple.com/app/id1142110895
+#!openUrl = https://apps.apple.com/app/id1142110895
 #!author = talltze[https://github.com/talltze]
 #!icon = https://hub.kelee.one/icons/app/TikTok.png
 #!system = iOS, iPadOS
