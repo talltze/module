@@ -11,17 +11,13 @@
 # === 拦截字节 HTTPDNS，防止下发国内纯 IP 绕过域名分流 ===
 DOMAIN,dig.bdurl.net,REJECT
 
-# === 挂在 amemv.com / douyin.com / zijieapi.com 下的 BGM、抖省省与资源更新（优先直连）===
+# === 挂在 amemv.com / douyin.com / zijieapi.com 下的 BGM、抖省省与 Gecko 资源包（优先直连）===
 DOMAIN-KEYWORD,awememusic,DIRECT
 DOMAIN-KEYWORD,local-services,DIRECT
 DOMAIN,life.douyin.com,DIRECT
 DOMAIN-KEYWORD,life5-normal,DIRECT
 DOMAIN,gecko.zijieapi.com,DIRECT
 DOMAIN-KEYWORD,gecko5-,DIRECT
-DOMAIN,mon.zijieapi.com,DIRECT
-DOMAIN,keyhub.zijieapi.com,DIRECT
-DOMAIN,timon.zijieapi.com,DIRECT
-DOMAIN,vcs.zijieapi.com,DIRECT
 
 # === 汽水音乐 & 开放平台（直连防海外版权限制与绕路）===
 DOMAIN,beta-luna.douyin.com,DIRECT
