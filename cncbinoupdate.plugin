@@ -1,6 +1,6 @@
 #!name = CNCBI🚫NoUpdate
 #!desc = 屏蔽旧版信银国际 App 的强制更新弹窗
-#!homepage = https://apps.apple.com/app/id1294956074
+#!openUrl = https://apps.apple.com/app/id1294956074
 #!author = talltze[https://github.com/talltze]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/cncbi.jpg
 #!system = iOS, iPadOS
