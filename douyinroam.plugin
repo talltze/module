@@ -11,7 +11,7 @@
 # === 拦截字节 HTTPDNS，防止下发国内纯 IP 绕过域名分流 ===
 DOMAIN,dig.bdurl.net,REJECT
 
-# === 挂在 amemv.com / douyin.com / zijieapi.com 下的媒体、本地生活与资源更新（优先直连）===
+# === 挂在 amemv.com / douyin.com / zijieapi.com 下的 BGM、抖省省与资源更新（优先直连）===
 DOMAIN-KEYWORD,awememusic,DIRECT
 DOMAIN-KEYWORD,local-services,DIRECT
 DOMAIN,life.douyin.com,DIRECT
@@ -31,30 +31,6 @@ DOMAIN,im-open.douyin.com,DIRECT
 DOMAIN,webcast-open.douyin.com,DIRECT
 DOMAIN,webcast5-open-lf.douyin.com,DIRECT
 DOMAIN,content-open.douyin.com,DIRECT
-
-# === 视频、短剧、直播、图片与静态资源 CDN（直连省流量）===
-DOMAIN-SUFFIX,douyinvod.com,DIRECT
-DOMAIN-SUFFIX,idouyinvod.com,DIRECT
-DOMAIN-SUFFIX,douyinpic.com,DIRECT
-DOMAIN-SUFFIX,idouyinpic.com,DIRECT
-DOMAIN-SUFFIX,douyinstatic.com,DIRECT
-DOMAIN-SUFFIX,idouyinstatic.com,DIRECT
-DOMAIN-SUFFIX,douyincdn.com,DIRECT
-DOMAIN-SUFFIX,idouyincdn.com,DIRECT
-DOMAIN-SUFFIX,douyinliving.com,DIRECT
-DOMAIN-SUFFIX,zjcdn.com,DIRECT
-DOMAIN-SUFFIX,qznovelvod.com,DIRECT
-DOMAIN-SUFFIX,fqnovelpic.com,DIRECT
-DOMAIN-SUFFIX,fqnovelstatic.com,DIRECT
-DOMAIN-SUFFIX,byteimg.com,DIRECT
-DOMAIN-SUFFIX,bytemaimg.com,DIRECT
-DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
-DOMAIN-SUFFIX,bytegecko.com,DIRECT
-DOMAIN-SUFFIX,byteeffecttos.com,DIRECT
-DOMAIN-SUFFIX,bytefcdn.com,DIRECT
-DOMAIN-SUFFIX,bytetos.com,DIRECT
-DOMAIN-SUFFIX,pstatp.com,DIRECT
-DOMAIN-SUFFIX,ixiguavideo.com,DIRECT
 
 # === 抖音评论、社交与核心 API（走插件设置中选择的节点或自定义策略组）===
 DOMAIN-SUFFIX,amemv.com,PROXY
