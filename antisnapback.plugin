@@ -1,0 +1,11 @@
+#!name = iReloc Anti-Snapback
+#!desc = 拦截苹果 Wi-Fi / 基站定位校验域名（gs-loc），稳定远距离虚拟定位且不影响 Apple 地图。
+#!homepage = https://github.com/talltze/module
+#!author = talltze[https://github.com/talltze]
+#!system = iOS, iPadOS
+#!loon_version = 3.5.3(1008)
+#!date = 2026-12-27
+#!tag = 工具
+
+[Rule]
+DOMAIN-WILDCARD,gs-loc*.apple.com,REJECT

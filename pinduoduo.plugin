@@ -1,10 +1,11 @@
 #!name = 拼多多去广告
 #!desc = 屏蔽拼多多开屏广告、HTTPDNS 绕过、QUIC、埋点遥测与 STUN 探测。
-#!openUrl = https://apps.apple.com/app/id1044283059
+#!homepage = https://apps.apple.com/app/id1044283059
 #!author = talltze[https://github.com/talltze]
 #!icon = https://raw.githubusercontent.com/talltze/module/main/icons/pinduoduo.jpg
 #!system = iOS, iPadOS
-#!date = 2026-12-25
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-27
 #!tag = 去广告
 
 [Rule]
@@ -41,4 +42,4 @@ request if ${url} ~= /^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/cappucci
 request if ${url} ~= /^https?:\/\/xg\.pinduoduo\.com\/ngrtt\/zqog(?:\?|$)/ then reject(200)
 
 [Mitm]
-hostname = api.pinduoduo.com, api.yangkeduo.com
+hostname = api.pinduoduo.com, api.yangkeduo.com, xg.pinduoduo.com
