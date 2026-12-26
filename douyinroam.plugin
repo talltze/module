@@ -4,6 +4,7 @@
 #!author = talltze[https://github.com/talltze]
 #!icon = https://hub.kelee.one/icons/app/TikTok.png
 #!system = iOS, iPadOS
+#!loon_version = 3.5.3(1008)
 #!date = 2026-12-27
 #!tag = 分流
 
@@ -12,12 +13,12 @@
 DOMAIN,dig.bdurl.net,REJECT
 
 # === 挂在 amemv.com / douyin.com / zijieapi.com 下的 BGM、抖省省与 Gecko 资源包（优先直连）===
-DOMAIN-KEYWORD,awememusic,DIRECT
-DOMAIN-KEYWORD,local-services,DIRECT
+DOMAIN-WILDCARD,*awememusic*.amemv.com,DIRECT
+DOMAIN-WILDCARD,*local-services*.amemv.com,DIRECT
 DOMAIN,life.douyin.com,DIRECT
-DOMAIN-KEYWORD,life5-normal,DIRECT
+DOMAIN-WILDCARD,*life5-normal*.amemv.com,DIRECT
 DOMAIN,gecko.zijieapi.com,DIRECT
-DOMAIN-KEYWORD,gecko5-,DIRECT
+DOMAIN-WILDCARD,*gecko5-*.zijieapi.com,DIRECT
 
 # === 汽水音乐 & 开放平台（直连防海外版权限制与绕路）===
 DOMAIN,beta-luna.douyin.com,DIRECT
